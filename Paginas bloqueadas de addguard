@@ -253,4 +253,55 @@
 ! CONTENIDO PARA ADULTOS VIA TRADUCTOR
 ! ========================================
 ||help-fansly-com.translate.goog^
-
+! ========================================
+! PAGINAS BLOQUEADAS
+||android16.logs.netflix.com.mshome.net^$important
+||android16.prod.cloud.netflix.com.mshome.net^$important
+||android16.prod.ftl.netflix.com.mshome.net^$important
+||youtubei.googleapis.com.mshome.net^$important
+||v10.events.data.microsoft.com^$important
+||v20.events.data.microsoft.com^$important
+||settings-win.data.microsoft.com^$important
+||activity.windows.com^$important^$important
+||telemetry.microsoft.com^$important^$important
+||recent.svc.cloud.microsoft^$important
+||roaming.svc.cloud.microsoft^$important
+||augloop.svc.cloud.microsoft^$important
+||incoming.telemetry.mozilla.org^$important
+||www.radios-guatemala.com^$important
+||www.inhab.claro.com.gt.mshome.net^$important
+||www.clarity.ms^$important
+||radio.garden^$important
+||streaming.dainusradio.com^$important
+||cdn.regional-radios.app-mind.com^$important
+||unionradio.radioca.st^$important
+||z-m-gateway.facebook.com.mshome.net^$important
+||www.walmart.com.gt^$important
+||www.avast.com^$important
+||www.facebook.com.mspas.hsb^$important
+||www.kemik.gt^$important
+||img.emisorasunidas.com^$important
+||guatemalaimportpremium.com^$important
+||feed.radiotime.com.mspas.hsb^$important
+||feed.radiotime.com^$important
+||laescuelademusica.net^$important
+||musicacristiana.com.ar^$important
+||www.allmusicas.net^$important
+||mx.donnermusic.com^$important
+||www.samsung.com^$important
+||www.tizen.org^$important
+||www.duolingo.com^$important
+||www.facebook.com.mshome.net^$important
+||www.surveys.customerscoops.app^$important
+||onlineradiobox.com^$important
+||scraper2.onlineradiobox.com^$important
+||pavbo.futbin.com^$important
+||cdn3.futbin.com^$important
+||future.lnk.to^$important
+||radiocm.akamaized.net.mshome.net^$important
+||radiopaedia.org^$important
+||fmmaya.com^$important
+||ajax.mytuner-radio.com^$important
+||www.letras.com^$important
+||www.musica.com^$important
+! ========================================
